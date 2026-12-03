@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: clickhouse-monitoring
-          image: ghcr.io/chmonitor/chmonitor:0.3.11
+          image: ghcr.io/chmonitor/chmonitor:0.3.12
           ports:
             - containerPort: 3000
           env:
